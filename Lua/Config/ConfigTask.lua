@@ -13,15 +13,15 @@ flag:详见 TaskConst.DialogBtnFlag
 --]]
 local config = {
 	[1] = {
-		id = 1, taskType = 1, name = [[1.帮风车男孩赶怪]], condition = {
+		id = 1, taskType = 1, name = [[1. Ajudar o Garoto do Moinho a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 2,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=3001, chat=[[我家被怪物占领了,你可以帮我赶走它们吗?]], flag=1},
-					{who=0, chat=[[好啊,但是你能给我什么好处?]], flag=1}, 
-					{who=3001, chat=[[我愿意献上我所有的节操...]], flag=2},
+					{who=3001, chat=[[Minha casa foi ocupada por monstros, você pode me ajudar a expulsá-los?]], flag=1},
+					{who=0, chat=[[Claro, mas o que você pode me dar em troca?]], flag=1}, 
+					{who=3001, chat=[[Estou disposto a oferecer toda a minha integridade...]], flag=2},
 				},
 			},
 			{
@@ -29,22 +29,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=0, chat=[[我把怪物都打掉了,快给我节操吧]], flag=1},
-					{who=3001, chat=[[去那边地上捡吧...]], flag=3},
+					{who=0, chat=[[Expulsei todos os monstros, me dê minha integridade logo]], flag=1},
+					{who=3001, chat=[[Vá pegar ali no chão...]], flag=3},
 				},
 			},
 		},
 	},
 	[2] = {
-		id = 2, taskType = 1, name = [[2.帮猫女赶怪]], condition = {
+		id = 2, taskType = 1, name = [[2. Ajudar a Mulher-Gato a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 3,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[我被那些怪物欺负了,可以帮我教训它们吗?]], flag=1},
-					{who=0, chat=[[看你这么骚，好吧]], flag=1}, 
-					{who=3002, chat=[[就喜欢你这么直接的...]], flag=2},
+					{who=3002, chat=[[Fui intimidada por aqueles monstros, pode me ajudar a dar uma lição neles?]], flag=1},
+					{who=0, chat=[[Vendo que você é tão charmosa, tudo bem]], flag=1}, 
+					{who=3002, chat=[[Gosto de você assim, direto...]], flag=2},
 				},
 			},
 			{
@@ -52,22 +52,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我帮你收拾它们了,给我一个吻吧]], flag=1},
-					{who=3002, chat=[[你确定吗?我是人妖]], flag=3},
+					{who=0, chat=[[Eu dei um jeito neles, me dê um beijo]], flag=1},
+					{who=3002, chat=[[Tem certeza? Sou travesti]], flag=3},
 				},
 			},
 		},
 	},
 	[3] = {
-		id = 3, taskType = 1, name = [[3.帮帮流浪剑客]], condition = {
+		id = 3, taskType = 1, name = [[3. Ajudar o Espadachim Errante]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 4,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=3000, chat=[[虽然我是剑客,但我答应过我师傅不再动刀的?]], flag=1},
-					{who=0, chat=[[说吧，被谁打了?]], flag=1}, 
-					{who=3000, chat=[[呜,是断头鬼]], flag=2},
+					{who=3000, chat=[[Embora eu seja um espadachim, prometi ao meu mestre não usar mais a espada?]], flag=1},
+					{who=0, chat=[[Diga, quem te bateu?]], flag=1}, 
+					{who=3000, chat=[[Uuu, foi o Fantasma Sem Cabeça]], flag=2},
 				},
 			},
 			{
@@ -75,22 +75,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=0, chat=[[以后它们不敢打你了]], flag=1},
-					{who=3000, chat=[[请受我一跪]], flag=3},
+					{who=0, chat=[[Eles não ousarão te bater mais]], flag=1},
+					{who=3000, chat=[[Por favor, aceite minha reverência]], flag=3},
 				},
 			},
 		},
 	},
 	[4] = {
-		id = 4, taskType = 1, name = [[4.帮下美女]], condition = {
+		id = 4, taskType = 1, name = [[4. Ajudar a Bela]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 5,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[我被那些怪物欺负了,可以帮我教训它们吗?]], flag=1},
-					{who=0, chat=[[看你这么骚，好吧]], flag=1}, 
-					{who=3002, chat=[[就喜欢你这么直接的...]], flag=2},
+					{who=3002, chat=[[Fui intimidada por aqueles monstros, pode me ajudar a dar uma lição neles?]], flag=1},
+					{who=0, chat=[[Vendo que você é tão charmosa, tudo bem]], flag=1}, 
+					{who=3002, chat=[[Gosto de você assim, direto...]], flag=2},
 				},
 			},
 			{
@@ -98,22 +98,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我帮你收拾它们了,给我一个吻吧]], flag=1},
-					{who=3002, chat=[[你确定吗?我是人妖]], flag=3},
+					{who=0, chat=[[Eu dei um jeito neles, me dê um beijo]], flag=1},
+					{who=3002, chat=[[Tem certeza? Sou travesti]], flag=3},
 				},
 			},
 		},
 	},
 	[5] = {
-		id = 5, taskType = 1, name = [[5.帮风车男孩赶怪]], condition = {
+		id = 5, taskType = 1, name = [[5. Ajudar o Garoto do Moinho a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 6,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=3001, chat=[[我家被怪物占领了,你可以帮我赶走它们吗?]], flag=1},
-					{who=0, chat=[[好啊,但是你能给我什么好处?]], flag=1}, 
-					{who=3001, chat=[[我愿意献上我所有的节操...]], flag=2},
+					{who=3001, chat=[[Minha casa foi ocupada por monstros, você pode me ajudar a expulsá-los?]], flag=1},
+					{who=0, chat=[[Claro, mas o que você pode me dar em troca?]], flag=1}, 
+					{who=3001, chat=[[Estou disposto a oferecer toda a minha integridade...]], flag=2},
 				},
 			},
 			{
@@ -121,22 +121,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=0, chat=[[我把怪物都打掉了,快给我节操吧]], flag=1},
-					{who=3001, chat=[[去那边地上捡吧...]], flag=3},
+					{who=0, chat=[[Expulsei todos os monstros, me dê minha integridade logo]], flag=1},
+					{who=3001, chat=[[Vá pegar ali no chão...]], flag=3},
 				},
 			},
 		},
 	},
 	[6] = {
-		id = 6, taskType = 1, name = [[6.帮帮流浪剑客]], condition = {
+		id = 6, taskType = 1, name = [[6. Ajudar o Espadachim Errante]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 7,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=3000, chat=[[虽然我是剑客,但我答应过我师傅不再动刀的?]], flag=1},
-					{who=0, chat=[[说吧，被谁打了?]], flag=1}, 
-					{who=3000, chat=[[呜,是断头鬼]], flag=2},
+					{who=3000, chat=[[Embora eu seja um espadachim, prometi ao meu mestre não usar mais a espada?]], flag=1},
+					{who=0, chat=[[Diga, quem te bateu?]], flag=1}, 
+					{who=3000, chat=[[Uuu, foi o Fantasma Sem Cabeça]], flag=2},
 				},
 			},
 			{
@@ -144,22 +144,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=0, chat=[[以后它们不敢打你了]], flag=1},
-					{who=3000, chat=[[请受我一跪]], flag=3},
+					{who=0, chat=[[Eles não ousarão te bater mais]], flag=1},
+					{who=3000, chat=[[Por favor, aceite minha reverência]], flag=3},
 				},
 			},
 		},
 	},
 	[7] = {
-		id = 7, taskType = 1, name = [[7.帮风车男孩赶怪]], condition = {
+		id = 7, taskType = 1, name = [[7. Ajudar o Garoto do Moinho a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 8,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=3001, chat=[[我家被怪物占领了,你可以帮我赶走它们吗?]], flag=1},
-					{who=0, chat=[[好啊,但是你能给我什么好处?]], flag=1}, 
-					{who=3001, chat=[[我愿意献上我所有的节操...]], flag=2},
+					{who=3001, chat=[[Minha casa foi ocupada por monstros, você pode me ajudar a expulsá-los?]], flag=1},
+					{who=0, chat=[[Claro, mas o que você pode me dar em troca?]], flag=1}, 
+					{who=3001, chat=[[Estou disposto a oferecer toda a minha integridade...]], flag=2},
 				},
 			},
 			{
@@ -167,22 +167,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=0, chat=[[我把怪物都打掉了,快给我节操吧]], flag=1},
-					{who=3001, chat=[[去那边地上捡吧...]], flag=3},
+					{who=0, chat=[[Expulsei todos os monstros, me dê minha integridade logo]], flag=1},
+					{who=3001, chat=[[Vá pegar ali no chão...]], flag=3},
 				},
 			},
 		},
 	},
 	[8] = {
-		id = 8, taskType = 1, name = [[8.帮下美女]], condition = {
+		id = 8, taskType = 1, name = [[8. Ajudar a Bela]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 9,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[我被那些怪物欺负了,可以帮我教训它们吗?]], flag=1},
-					{who=0, chat=[[看你这么骚，好吧]], flag=1}, 
-					{who=3002, chat=[[就喜欢你这么直接的...]], flag=2},
+					{who=3002, chat=[[Fui intimidada por aqueles monstros, pode me ajudar a dar uma lição neles?]], flag=1},
+					{who=0, chat=[[Vendo que você é tão charmosa, tudo bem]], flag=1}, 
+					{who=3002, chat=[[Gosto de você assim, direto...]], flag=2},
 				},
 			},
 			{
@@ -190,22 +190,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我帮你收拾它们了,给我一个吻吧]], flag=1},
-					{who=3002, chat=[[你确定吗?我是人妖]], flag=3},
+					{who=0, chat=[[Eu dei um jeito neles, me dê um beijo]], flag=1},
+					{who=3002, chat=[[Tem certeza? Sou travesti]], flag=3},
 				},
 			},
 		},
 	},
 	[9] = {
-		id = 9, taskType = 1, name = [[9.帮风车男孩赶怪]], condition = {
+		id = 9, taskType = 1, name = [[9. Ajudar o Garoto do Moinho a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 10,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=3001, chat=[[我家被怪物占领了,你可以帮我赶走它们吗?]], flag=1},
-					{who=0, chat=[[好啊,但是你能给我什么好处?]], flag=1}, 
-					{who=3001, chat=[[我愿意献上我所有的节操...]], flag=2},
+					{who=3001, chat=[[Minha casa foi ocupada por monstros, você pode me ajudar a expulsá-los?]], flag=1},
+					{who=0, chat=[[Claro, mas o que você pode me dar em troca?]], flag=1}, 
+					{who=3001, chat=[[Estou disposto a oferecer toda a minha integridade...]], flag=2},
 				},
 			},
 			{
@@ -213,22 +213,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=0, chat=[[我把怪物都打掉了,快给我节操吧]], flag=1},
-					{who=3001, chat=[[去那边地上捡吧...]], flag=3},
+					{who=0, chat=[[Expulsei todos os monstros, me dê minha integridade logo]], flag=1},
+					{who=3001, chat=[[Vá pegar ali no chão...]], flag=3},
 				},
 			},
 		},
 	},
 	[10] = {
-		id = 10, taskType = 1, name = [[10.帮猫女赶怪]], condition = {
+		id = 10, taskType = 1, name = [[10. Ajudar a Mulher-Gato a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 11,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[我被那些怪物欺负了,可以帮我教训它们吗?]], flag=1},
-					{who=0, chat=[[看你这么骚，好吧]], flag=1}, 
-					{who=3002, chat=[[就喜欢你这么直接的...]], flag=2},
+					{who=3002, chat=[[Fui intimidada por aqueles monstros, pode me ajudar a dar uma lição neles?]], flag=1},
+					{who=0, chat=[[Vendo que você é tão charmosa, tudo bem]], flag=1}, 
+					{who=3002, chat=[[Gosto de você assim, direto...]], flag=2},
 				},
 			},
 			{
@@ -236,22 +236,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我帮你收拾它们了,给我一个吻吧]], flag=1},
-					{who=3002, chat=[[你确定吗?我是人妖]], flag=3},
+					{who=0, chat=[[Eu dei um jeito neles, me dê um beijo]], flag=1},
+					{who=3002, chat=[[Tem certeza? Sou travesti]], flag=3},
 				},
 			},
 		},
 	},
 	[11] = {
-		id = 11, taskType = 1, name = [[11.帮帮流浪剑客]], condition = {
+		id = 11, taskType = 1, name = [[11. Ajudar o Espadachim Errante]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 12,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=3000, chat=[[虽然我是剑客,但我答应过我师傅不再动刀的?]], flag=1},
-					{who=0, chat=[[说吧，被谁打了?]], flag=1}, 
-					{who=3000, chat=[[呜,是断头鬼]], flag=2},
+					{who=3000, chat=[[Embora eu seja um espadachim, prometi ao meu mestre não usar mais a espada?]], flag=1},
+					{who=0, chat=[[Diga, quem te bateu?]], flag=1}, 
+					{who=3000, chat=[[Uuu, foi o Fantasma Sem Cabeça]], flag=2},
 				},
 			},
 			{
@@ -259,22 +259,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=0, chat=[[以后它们不敢打你了]], flag=1},
-					{who=3000, chat=[[请受我一跪]], flag=3},
+					{who=0, chat=[[Eles não ousarão te bater mais]], flag=1},
+					{who=3000, chat=[[Por favor, aceite minha reverência]], flag=3},
 				},
 			},
 		},
 	},
 	[12] = {
-		id = 12, taskType = 1, name = [[12.帮风车男孩赶怪]], condition = {
+		id = 12, taskType = 1, name = [[12. Ajudar o Garoto do Moinho a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 13,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=3001, chat=[[我家被怪物占领了,你可以帮我赶走它们吗?]], flag=1},
-					{who=0, chat=[[好啊,但是你能给我什么好处?]], flag=1}, 
-					{who=3001, chat=[[我愿意献上我所有的节操...]], flag=2},
+					{who=3001, chat=[[Minha casa foi ocupada por monstros, você pode me ajudar a expulsá-los?]], flag=1},
+					{who=0, chat=[[Claro, mas o que você pode me dar em troca?]], flag=1}, 
+					{who=3001, chat=[[Estou disposto a oferecer toda a minha integridade...]], flag=2},
 				},
 			},
 			{
@@ -282,22 +282,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3001, content = {
-					{who=0, chat=[[我把怪物都打掉了,快给我节操吧]], flag=1},
-					{who=3001, chat=[[去那边地上捡吧...]], flag=3},
+					{who=0, chat=[[Expulsei todos os monstros, me dê minha integridade logo]], flag=1},
+					{who=3001, chat=[[Vá pegar ali no chão...]], flag=3},
 				},
 			},
 		},
 	},
 	[13] = {
-		id = 13, taskType = 1, name = [[13.帮猫女赶怪]], condition = {
+		id = 13, taskType = 1, name = [[13. Ajudar a Mulher-Gato a expulsar monstros]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 14,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[我被那些怪物欺负了,可以帮我教训它们吗?]], flag=1},
-					{who=0, chat=[[看你这么骚，好吧]], flag=1}, 
-					{who=3002, chat=[[就喜欢你这么直接的...]], flag=2},
+					{who=3002, chat=[[Fui intimidada por aqueles monstros, pode me ajudar a dar uma lição neles?]], flag=1},
+					{who=0, chat=[[Vendo que você é tão charmosa, tudo bem]], flag=1}, 
+					{who=3002, chat=[[Gosto de você assim, direto...]], flag=2},
 				},
 			},
 			{
@@ -305,22 +305,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我帮你收拾它们了,给我一个吻吧]], flag=1},
-					{who=3002, chat=[[你确定吗?我是人妖]], flag=3},
+					{who=0, chat=[[Eu dei um jeito neles, me dê um beijo]], flag=1},
+					{who=3002, chat=[[Tem certeza? Sou travesti]], flag=3},
 				},
 			},
 		},
 	},
 	[14] = {
-		id = 14, taskType = 1, name = [[14.帮帮流浪剑客]], condition = {
+		id = 14, taskType = 1, name = [[14. Ajudar o Espadachim Errante]], condition = {
 			{conditionType = 1, conditionValue = 1},
 		}, nextTaskID = 15,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=3000, chat=[[虽然我是剑客,但我答应过我师傅不再动刀的?]], flag=1},
-					{who=0, chat=[[说吧，被谁打了?]], flag=1}, 
-					{who=3000, chat=[[呜,是断头鬼]], flag=2},
+					{who=3000, chat=[[Embora eu seja um espadachim, prometi ao meu mestre não usar mais a espada?]], flag=1},
+					{who=0, chat=[[Diga, quem te bateu?]], flag=1}, 
+					{who=3000, chat=[[Uuu, foi o Fantasma Sem Cabeça]], flag=2},
 				},
 			},
 			{
@@ -328,22 +328,22 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3000, content = {
-					{who=0, chat=[[以后它们不敢打你了]], flag=1},
-					{who=3000, chat=[[请受我一跪]], flag=3},
+					{who=0, chat=[[Eles não ousarão te bater mais]], flag=1},
+					{who=3000, chat=[[Por favor, aceite minha reverência]], flag=3},
 				},
 			},
 		},
 	},
 	[999] = {
-		id = 999, taskType = 1, name = [[帮小白采花]], condition = {
+		id = 999, taskType = 1, name = [[Ajudar Xiao Bai a colher flores]], condition = {
 			{conditionType = 1, conditionValue = 1}, {conditionType = 2, conditionValue = 1},
 		}, nextTaskID = 3,
 		subTasks = {
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=3002, chat=[[可以采朵花给我吗?]]},
-					{who=0, chat=[[没问题,但是你可以嫁给我吗?]]}, 
-					{who=3002, chat=[[你先采来看看嘛]]},
+					{who=3002, chat=[[Pode colher uma flor para mim?]]},
+					{who=0, chat=[[Sem problemas, mas você pode se casar comigo?]]}, 
+					{who=3002, chat=[[Colha primeiro para eu ver]]},
 				},
 			},
 			{
@@ -351,9 +351,9 @@ local config = {
 			},
 			{
 				subType = 1, sceneID=1001, contentID = 3002, content = {
-					{who=0, chat=[[我们结婚吧]]},
-					{who=3002, chat=[[来吧,刚好我怀了你的孩子...]]},
-					{who=0, chat=[[...我们好像才第一天认识]]},
+					{who=0, chat=[[Vamos nos casar]]},
+					{who=3002, chat=[[Vamos, acabei de engravidar do seu filho...]]},
+					{who=0, chat=[[...parece que nos conhecemos hoje]]},
 				},
 			},
 		},

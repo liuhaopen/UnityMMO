@@ -1,10 +1,10 @@
 --前3位是模块号，后四位为该模块的递增错误码
 local ConfigErrorCode = {
-	[0] = [[没有错误]],
-	[1] = [[未知错误]],
-	[2000001] = [[不可由客户端发起完成任务]],
-	[2000002] = [[玩家没有该任务]],
-	[2000003] = [[没有该任务配置]],
+	[0] = [[Sem erro]],
+	[1] = [[Erro desconhecido]],
+	[2000001] = [[A tarefa não pode ser concluída pelo cliente]],
+	[2000002] = [[O jogador não tem esta tarefa]],
+	[2000003] = [[Configuração de tarefa não encontrada]],
 }
 
 return ConfigErrorCode

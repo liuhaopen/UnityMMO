@@ -1,34 +1,34 @@
 # UnityMMO
-很多东西不好在工作项目上尝试(比如 ECS),所以就有了本项目,我打算利用业余时间从头制作一个 3D-MMO 游戏,大部分功能虽然都多少接触过,但我想换个做法,不然就不好玩了.前端主要用 lua 开发.后端用 skynet.  
-详细的设计和进度见：[Wiki](https://github.com/liuhaopen/UnityMMO/wiki "Wiki")  
+Muitas coisas são difíceis de testar em projetos de trabalho (como ECS), por isso criei este projeto. Pretendo usar meu tempo livre para criar um jogo 3D-MMO do zero. Embora eu já tenha tido contato com a maioria das funcionalidades, quero tentar abordagens diferentes, senão não tem graça. O front-end é desenvolvido principalmente em Lua. O back-end usa Skynet.
+Design detalhado e progresso em: [Wiki](https://github.com/liuhaopen/UnityMMO/wiki "Wiki")
 
-# Usage
-克隆本项目: git clone https://github.com/liuhaopen/UnityMMO.git --recurse  
-前端:  
-下载下来后整个目录就是 Unity 的项目目录,用 Unity 打开,运行 main.unity 场景即可进入游戏的登录界面  
-注:由于游戏资源过大且经常变更(每个版本的资源都会保存在 .git 文件夹里, clone 就要好久了),所以放到另外的项目管理,可在 [UnityMMO-Resource](https://github.com/liuhaopen/UnityMMO-Resource/tree/master/Assets/AssetBundleRes "UnityMMO-Resource") 下载里面的文件并把 Assets/AssetBundleRes 及其 meta 文件复制到本项目的 Assets 目录里(注:有些插件因为版权问题就没上传了,从其中的 download-page 见购买链接)  
-后端:  
-参考项目：[SkynetMMO](https://github.com/liuhaopen/SkynetMMO "SkynetMMO")  
+# Como Usar
+Clone este projeto: git clone https://github.com/liuhaopen/UnityMMO.git --recurse
+Front-end:
+Após o download, o diretório inteiro é um diretório de projeto Unity. Abra com o Unity e execute a cena main.unity para entrar na tela de login do jogo.
+Nota: Como os recursos do jogo são muito grandes e mudam frequentemente (os recursos de cada versão são salvos na pasta .git, tornando o clone demorado), eles são colocados em um gerenciamento de projeto separado. Você pode baixar os arquivos em [UnityMMO-Resource](https://github.com/liuhaopen/UnityMMO-Resource/tree/master/Assets/AssetBundleRes "UnityMMO-Resource") e copiar a pasta Assets/AssetBundleRes e seus arquivos meta para o diretório Assets deste projeto (Nota: alguns plugins não foram carregados devido a direitos autorais, veja os links de compra na download-page).
+Back-end:
+Projeto de referência: [SkynetMMO](https://github.com/liuhaopen/SkynetMMO "SkynetMMO")
 
-# Status & Prerequisites
+# Status e Pré-requisitos
 ```
-Unity version: 2019.4.28f1
-Platforms    : 
-client for Windows Android IOS;  
-server only for Linux;
+Versão do Unity: 2019.4.28f1
+Plataformas    : 
+cliente para Windows Android IOS;  
+servidor apenas para Linux;
 ```
 
-# Recent GIF
-21.06.28：决定不用 Unity 的 Entities 了，主要是不好热更，而且又不好用，所以还是用 lua 另外实现了一套 [ecs](https://github.com/liuhaopen/ecs "ecs")，后面也会把战斗，场景相关的逻辑也挪到 lua 上，做成可以实际用的项目吧。
-20.03.08：把服务器代码分隔到另外的 git 项目
-19.07.03：初步实现了自动寻路去找 npc 对话和打怪两种任务：    
-![image](https://github.com/liuhaopen/ReadmeResources/blob/master/UnityMMO/auto_talk_and_fight.gif)     
-19.07.10：增加一个副本场景：    
-![image](https://github.com/liuhaopen/ReadmeResources/blob/master/UnityMMO/change_scene.gif)     
-19.07.31：初步完成背包和 GM 系统      
-19.08.11：初步完成基于 action 组件的技能系统,见 Server/lualib/Action及 FightMgr,Hurt 和 PickTarget.lua          
-19.08.13：完成复活流程      
-19.08.28：最近经常在手机上测试，优化了一波：摄像机操作，资源预加载，对象池，和使用了 AutoLOD 插件为各场景节点生成了两级简模（其实很多模型在最远处时是可以用一个面片替代的，就是做成公告板永远面向摄像机，但没美术资源就算了），树的话删了不少上万三角面的了。灯光烘培改成用 Distance ShadowMask,近处实时阴影远处贴图。暂时可以在我的垃圾手机流畅运行了。    
-19.09.07：后端增加 buff:火，毒，冰冻，晕眩，吸血，扣属性(防御、攻击等)，沉默。详见 BuffActions.lua。前端目前只加了吸血和晕眩的效果。  
-19.09.18：增加各平台的图片格式管理工具，针对不同用途的图片使用不同深度，比如安卓平台时 ui 文件夹里的图片用 ETC2_RGBA8，模型图片用 ETC_RGB8 等等，在 iOS 就用 ASTC 系列的格式。详细见 unity 编辑器菜单：TextureFormatter   
-19.10.21：最近忙工作上的事，而且想要憋个大招，所以未来一个月进度会慢下来，先搞下小 ui 界面。  
+# GIFs Recentes
+21.06.28: Decidi não usar as Entities do Unity, principalmente porque é difícil fazer hotfix e não é fácil de usar, então implementei outro conjunto de [ecs](https://github.com/liuhaopen/ecs "ecs") em Lua. Mais tarde, também moverei a lógica de combate e cena para Lua, tornando-o um projeto prático.
+20.03.08: Separei o código do servidor em outro projeto git.
+19.07.03: Implementação preliminar de busca automática de caminho para falar com NPCs e lutar contra monstros:
+![image](https://github.com/liuhaopen/ReadmeResources/blob/master/UnityMMO/auto_talk_and_fight.gif)
+19.07.10: Adicionado uma cena de dungeon:
+![image](https://github.com/liuhaopen/ReadmeResources/blob/master/UnityMMO/change_scene.gif)
+19.07.31: Conclusão preliminar do sistema de mochila e GM.
+19.08.11: Conclusão preliminar do sistema de habilidades baseado em componentes de ação, veja Server/lualib/Action e FightMgr, Hurt e PickTarget.lua.
+19.08.13: Fluxo de ressurreição concluído.
+19.08.28: Testando frequentemente no celular recentemente, fiz uma otimização: operação de câmera, pré-carregamento de recursos, pool de objetos e uso do plugin AutoLOD para gerar modelos simplificados de dois níveis para cada nó da cena (na verdade, muitos modelos podem ser substituídos por um plano quando estão muito distantes, ou seja, feitos como billboards sempre voltados para a câmera, mas como não tenho recursos de arte, deixei assim). As árvores foram reduzidas em dezenas de milhares de triângulos. O bake de luz foi alterado para usar Distance ShadowMask, sombras em tempo real de perto e mapas de textura de longe. Por enquanto, roda suavemente no meu celular ruim.
+19.09.07: Back-end adicionou buffs: fogo, veneno, congelamento, atordoamento, roubo de vida, redução de atributos (defesa, ataque, etc.), silêncio. Veja BuffActions.lua. O front-end atualmente só adicionou efeitos de roubo de vida e atordoamento.
+19.09.18: Adicionada ferramenta de gerenciamento de formato de imagem para várias plataformas, usando diferentes profundidades para imagens de diferentes propósitos, por exemplo, imagens na pasta ui usam ETC2_RGBA8 na plataforma Android, imagens de modelo usam ETC_RGB8, etc., e no iOS usam formatos da série ASTC. Detalhes no menu do editor Unity: TextureFormatter.
+19.10.21: Recentemente ocupado com o trabalho e querendo preparar algo grande, então o progresso será lento no próximo mês. Vou trabalhar um pouco na interface do usuário.
